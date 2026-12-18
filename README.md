@@ -6,13 +6,13 @@ An unofficial, free fan mod for **Phantom Blade Zero** (Steam, tested on build 2
 
 ## Downloads
 
-Built packages are attached to the [Releases](../../releases) page; the same archives are on the Nexus page.
+The All-in-One archive is attached to the [Releases](../../releases) page. The other archives are on the Nexus page.
 
-| Archive | What it is |
-| --- | --- |
-| `JinGuBang_PBZ_V1.2_AllInOne_With_UE4SS.zip` | Everything for a first install: the UE4SS runtime and the complete mod. |
-| `JinGuBang_PBZ_V1.2_MainMod.zip` | The mod only, for a game folder that already has a compatible UE4SS runtime. |
-| `JinGuBang_PBZ_V1.2_MainMod_NoWukongAudio.zip` | The mod without the Wukong sound files and sound engine: the staff uses the game's own sounds. Needs a UE4SS runtime that is already installed. |
+| Archive | What it is | Where |
+| --- | --- | --- |
+| `JinGuBang_PBZ_V1.2_AllInOne_With_UE4SS.zip` | Everything for a first install: the UE4SS runtime and the complete mod. | Here under Releases, and on Nexus. |
+| `JinGuBang_PBZ_V1.2_MainMod.zip` | The mod only, for a game folder that already has a compatible UE4SS runtime. | Nexus. |
+| `JinGuBang_PBZ_V1.2_MainMod_NoWukongAudio.zip` | The mod without the Wukong sound files and sound engine: the staff uses the game's own sounds. Needs a UE4SS runtime that is already installed. | Nexus. |
 
 Check a download against `SHA256SUMS.txt`, which is attached to the release. Current version 1.2:
 
