@@ -6,20 +6,20 @@ An unofficial, free fan mod for **Phantom Blade Zero** (Steam, tested on build 2
 
 ## Downloads
 
-The All-in-One archive is attached to the [Releases](../../releases) page. The other archives are on the Nexus page.
+The All-in-One and full MainMod archives are attached to the [Releases](../../releases) page. The no-audio archive is on the Nexus page.
 
 | Archive | What it is | Where |
 | --- | --- | --- |
-| `JinGuBang_PBZ_V1.2_AllInOne_With_UE4SS.zip` | Everything for a first install: the UE4SS runtime and the complete mod. | Here under Releases, and on Nexus. |
-| `JinGuBang_PBZ_V1.2_MainMod.zip` | The mod only, for a game folder that already has a compatible UE4SS runtime. | Nexus. |
-| `JinGuBang_PBZ_V1.2_MainMod_NoWukongAudio.zip` | The mod without the Wukong sound files and sound engine: the staff uses the game's own sounds. Needs a UE4SS runtime that is already installed. | Nexus. |
+| `JinGuBang_PBZ_V1.3_AllInOne_With_UE4SS.zip` | Everything for a first install: the UE4SS runtime and the complete mod (with 234 Wukong sounds). | Here under Releases. |
+| `JinGuBang_PBZ_V1.3_MainMod.zip` | The complete mod only (with 234 Wukong sounds), for a game folder that already has a compatible UE4SS runtime. | Here under Releases. |
+| `JinGuBang_PBZ_V1.3_MainMod_NoWukongAudio.zip` | The mod without the Wukong sound files and sound engine: the staff uses the game's own sounds. Needs a UE4SS runtime that is already installed. | Nexus. |
 
-Check a download against `SHA256SUMS.txt`, which is attached to the release. Current version 1.2:
+Check a download against `SHA256SUMS.txt`, which is attached to the release. Current version 1.3:
 
 ```
-b92383b59415be7b633e47a47880cb826d62300928301e1dcbbd47ff1a734111  JinGuBang_PBZ_V1.2_AllInOne_With_UE4SS.zip
-41683276adeeb64c3d570002a7f0e1637b301ae3835829586fdd28c492b1c076  JinGuBang_PBZ_V1.2_MainMod.zip
-460e29743fa60b5e4d6fa009afe2a2b33f3d23d66d80cd3e101681d966d54a79  JinGuBang_PBZ_V1.2_MainMod_NoWukongAudio.zip
+8fd7783c3f974c6dd78351193313c53321d8e630ecbd92ad9ca8a2ddc2520199  JinGuBang_PBZ_V1.3_AllInOne_With_UE4SS.zip
+3b8860a5dbd662fa1baef8f0827c17223823ac924a73e1bf013de8ba6bdf6fc4  JinGuBang_PBZ_V1.3_MainMod.zip
+dfe688e3b38ba441f7506369abe048b4db9a277545ad67f260a5557702dddd2f  JinGuBang_PBZ_V1.3_MainMod_NoWukongAudio.zip
 ```
 
 ## Install (Steam)
@@ -29,7 +29,7 @@ b92383b59415be7b633e47a47880cb826d62300928301e1dcbbd47ff1a734111  JinGuBang_PBZ_
 3. Extract the archive directly into the PBZ root directory (not into `Binaries\Win64`).
 4. Launch the game from Steam and equip "Ruyi Jingu Bang" (the GuiTouBlade slot).
 
-Upgrading from 1.1: extract the package over the game folder. Each archive carries the full readme of the mod (`README_CN_EN.txt`, English and Chinese).
+Upgrading from 1.2: extract the package over the game folder. Each archive carries the full readme of the mod (`README_CN_EN.txt`, English and Chinese).
 
 ## Uninstall
 
@@ -54,14 +54,14 @@ The mod's logic is Lua scripts, shipped as source inside every archive. Three ot
 
 - Ruyi Jingu Bang assets and combat inspiration belong to Game Science (Black Myth: Wukong).
 - Phantom Blade Zero and its framework belong to S-GAME.
-- The Lua code was written with AI assistance (OpenAI Codex) from the author's designs and playtesting.
+- The Lua code was written with AI assistance from the author's designs and playtesting.
 - Unofficial, free, non-commercial fan mod. No paid redistribution. Provided as is; back up your saves.
 
 ## 中文说明
 
 《影之刃零》的非官方免费同人 Mod：把主武器「红妆鬼斩」重制为《黑神话：悟空》的如意金箍棒，包含完整棍法、识破（F）与斩棍式追击、凤凰穿云刺、移动蓄力重劈、大闹天宫大招（Q）、234 条悟空音效与赤红闪电特效，并带中英双语的游戏内设置开关。
 
-- 下载：本仓库的 Releases 页面，或 [N 网模组页面](https://www.nexusmods.com/phantombladezero/mods/2054)。
+- 下载：完整带音效整合包在本仓库 Releases 页面，无悟空音效精简版在 [N 网模组页面](https://www.nexusmods.com/phantombladezero/mods/2054)。
 - 安装：完全退出游戏并备份存档，把压缩包直接解压合并到游戏根目录 `...\steamapps\common\PBZ`（不是 `Binaries\Win64`），进游戏后装备「如意金箍棒」。
 - 不带悟空音效的版本：招式相同，武器使用游戏原版音效，需要已安装 UE4SS。
 - 校验：下载后可用 Releases 附件 `SHA256SUMS.txt` 核对文件。
